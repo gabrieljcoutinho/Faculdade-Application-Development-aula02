@@ -1,0 +1,30 @@
+
+
+body{
+    background-color: aqua;
+}
+
+    h2{
+        color: red;
+
+    }
+
+    a{
+                background-color: red;
+                color: green;
+            }
+
+
+                h1{
+                    color: yellow;
+                    font-family: 30px;
+                }
+
+                li{
+                    color: purple;
+                }
+
+                img{
+                        padding-left: 10rem;
+                     width:530px;
+                }
